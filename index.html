@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quale portatile comprare</title>
+<meta name="claude:search" content="Guida in italiano semplice per scegliere un portatile Windows per Office e statistica, con una classifica di 36 modelli nuovi, ricondizionati e usati, filtrabile e ordinabile. Ogni riga mostra prezzo, processore con barra di potenza, memoria, disco, schermo in pollici, peso e pro e contro. Include un piccolo glossario, una lista di controlli per comprare usato e i negozi dove vederli. Simile a una tabella comparativa di una rivista di consumatori.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#111,#ece8e2);--panel:light-dark(#fff,#221f1c);--mut:light-dark(#57524c,#aaa299);--rule:light-dark(#cdc7bf,#3b3631);--acc:light-dark(#c8371e,#ff6d50);--ok:light-dark(#1f6b3a,#7fd19a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(34px,5.4vw,54px);line-height:1.04;margin:0 0 14px;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.08;margin:0 0 10px;font-weight:800}
+h3{font-size:19px;margin:0 0 6px;line-height:1.25}
+p{margin:0 0 12px;max-width:70ch}
+small{font-size:13.5px;color:var(--mut)}
+a{color:var(--acc);font-weight:700}
+.lede{font-size:clamp(17px,1.6vw,20px);max-width:62ch}
+.note{background:var(--panel);border-left:0;padding:14px 18px;margin:18px 0 0;max-width:820px}
+.note b{color:var(--acc)}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2px;margin-top:28px;background:var(--rule);border:2px solid var(--ink)}
+.pk{background:var(--panel);padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px}
+.pk .why{font-size:14px;font-weight:700;color:var(--acc)}
+.pk .nm{font-size:20px;font-weight:800;line-height:1.2}
+.pk .pr{font-size:30px;font-weight:800;line-height:1}
+.pk p{font-size:15px;margin:0}
+.pk .rk{font-size:13.5px;color:var(--mut)}
+nav.scroll{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding-block:12px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;padding:8px 12px;border:1px solid var(--rule);background:var(--panel);font-weight:500}
+nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--ink)}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px 34px;margin-top:18px}
+.gl div{border-top:2px solid var(--ink);padding-top:10px}
+.gl b{display:block;font-size:18px;margin-bottom:2px}
+.gl p{font-size:15.5px;margin:0}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 14px}
+.ctl button{font:inherit;font-size:15.5px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:var(--panel);color:var(--ink);cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ctl label{margin-left:auto;display:flex;gap:8px;align-items:center;font-weight:500}
+.ctl select{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:1.5px solid var(--ink);background:var(--panel);color:var(--ink)}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--panel);min-width:1080px}
+th{font-size:13.5px;text-align:left;font-weight:700;padding:12px 10px;border-bottom:2px solid var(--ink);vertical-align:bottom;position:sticky;top:0;background:var(--panel)}
+td{padding:14px 10px;border-bottom:1px solid var(--rule);vertical-align:top;font-size:15px}
+td small{display:block;line-height:1.35;margin-top:2px}
+td.rk{width:64px}
+td.rk b{font-size:26px;font-weight:800;line-height:1;display:block}
+tr.top td.rk b{color:var(--acc)}
+td.nm strong{font-size:16.5px;display:block;line-height:1.25}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;margin-top:5px;border:1.5px solid var(--ink)}
+.tag.nuovo{background:var(--ink);color:var(--panel)}
+.tag.ricond{border-color:var(--acc);color:var(--acc)}
+td.pr b{font-size:18px;white-space:nowrap}
+.bar{height:8px;background:var(--rule);margin:6px 0 3px;max-width:150px}
+.bar i{display:block;height:100%;background:var(--ink)}
+.bar.hi i{background:var(--acc)}
+td.sc b{font-size:18px}
+td.pc{min-width:230px}
+td.pc span{display:block;font-size:14.5px;line-height:1.4}
+td.pc .ok{color:var(--ok)}
+td.pc .ko{margin-top:4px}
+td.w a{display:inline-block;margin-top:6px;white-space:nowrap}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px;background:var(--rule);border:2px solid var(--ink);margin-top:18px}
+.cmp div{background:var(--panel);padding:18px}
+.cmp dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:15px}
+.cmp dt{font-weight:700}
+.cmp dd{margin:0}
+ol.chk{margin:16px 0 0;padding-left:1.3em;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px 40px;max-width:1240px}
+ol.chk li{padding-left:4px}
+ol.chk b{display:block}
+.shops{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px 34px;margin-top:16px}
+.shops div{border-top:2px solid var(--ink);padding-top:10px}
+.shops p{font-size:15.5px;margin:0}
+.dark{background:var(--ink);color:var(--bg)}
+.dark a{color:light-dark(#ff8a70,#c8371e)}
+.dark small{color:inherit;opacity:.8}
+.foot p{font-size:15px}
+@media(max-width:900px){
+ table{min-width:0;font-size:14px}
+ .stack thead{display:none}
+ .stack tr{display:grid;padding-block:12px;border-bottom:2px solid var(--ink)}
+ .stack td{display:flow-root;border:0;padding:4px 12px;padding-inline-start:8.4em;text-align:start}
+ .stack td::before{content:attr(data-l);float:inline-start;width:7.8em;margin-inline-start:-8em;white-space:normal;font-size:13.5px;color:var(--mut);font-weight:700}
+ .stack td:empty{display:none}
+ .stack td.rk{width:auto} .stack td.rk b{font-size:22px;display:inline} .stack td.rk small{display:inline;margin-left:6px}
+ td.pc{min-width:0}
+ .ctl label{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+ <div class="in">
+  <h1>Quale portatile comprare</h1>
+  <p class="lede">Per Office e statistica (SPSS, Minitab o SAS) serve un portatile <b>Windows con processore Intel o AMD</b>. Abbiamo confrontato 36 portatili trovati il 20 dicembre 2026, nuovi, ricondizionati e usati in Umbria, con un budget fino a circa 1.200 €. Qui sotto i cinque consigli; più giù la classifica completa.</p>
+  <div class="picks" id="picks"></div>
+  <p class="note"><b>Niente Mac e niente processori Snapdragon.</b> SPSS, Minitab e SAS su quei computer non funzionano, o funzionano male. Prima di comprare, controlla sempre che nella scheda il processore sia <b>Intel</b> o <b>AMD</b>.</p>
+ </div>
+</header>
+
+<div class="band" style="padding-block:0">
+ <div class="in">
+  <nav class="scroll" aria-label="Sezioni">
+   <a href="#parole">Le parole da sapere</a>
+   <a href="#classifica">Classifica completa</a>
+   <a href="#tipi">Nuovo, ricondizionato o usato</a>
+   <a href="#usato">Comprare usato</a>
+   <a href="#negozi">Negozi a Perugia</a>
+   <a href="#metodo">Come è fatta la classifica</a>
+  </nav>
+ </div>
+</div>
+
+<section class="band" id="parole">
+ <div class="in">
+  <h2>Sei parole per leggere la tabella</h2>
+  <div class="gl">
+   <div><b>Processore</b><p>È il motore del computer. Più "core" ha, più lavori fa insieme: conta per i calcoli statistici. Nella tabella la barra <i>Potenza</i> lo riassume: più è lunga, meglio è.</p></div>
+   <div><b>RAM (memoria)</b><p>È il piano della scrivania: più è grande, più programmi e file puoi tenere aperti senza che il computer rallenti. 16 GB bastano, 32 GB sono comodi. <i>Non aumentabile</i> vuol dire che resta così per sempre.</p></div>
+   <div><b>Disco</b><p>È l'armadio dove stanno programmi, documenti e foto. 512 GB vanno bene, 1 TB (cioè 1.000 GB) è abbondante, 256 GB è poco.</p></div>
+   <div><b>Schermo</b><p>Si misura in pollici sulla diagonale. 14″ è comodo da portare in giro, 16″ è più grande per Excel ma pesa di più. <i>OLED</i> ha colori e neri più belli; <i>IPS</i> è lo schermo normale; <i>base</i> vuol dire colori spenti.</p></div>
+   <div><b>Batteria</b><p>Si misura in Wh: più alto è il numero, più dura lontano dalla presa. Sopra i 60 Wh è un'autonomia buona.</p></div>
+   <div><b>Caricatore non incluso</b><p>Diversi modelli nuovi arrivano senza alimentatore. Ne serve uno USB-C da 65 W, che costa circa 30–50 €. In tabella è segnato sotto il prezzo.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="classifica" style="padding-top:0">
+ <div class="in">
+  <h2>La classifica completa</h2>
+  <p>Il numero a sinistra è la posizione di ogni portatile rispetto a tutti gli altri, dal migliore (1°) al meno consigliato. Puoi vedere solo i nuovi, i ricondizionati o gli usati, oppure ordinarli in un altro modo: la posizione resta quella della classifica generale.</p>
+  <div class="ctl">
+   <div role="group" aria-label="Filtra" style="display:flex;flex-wrap:wrap;gap:8px" id="filters">
+    <button type="button" data-f="all" aria-pressed="true">Tutti</button>
+    <button type="button" data-f="nuovo" aria-pressed="false">Nuovi</button>
+    <button type="button" data-f="ricond" aria-pressed="false">Ricondizionati</button>
+    <button type="button" data-f="usato" aria-pressed="false">Usati in Umbria</button>
+   </div>
+   <label for="sort">Ordina per
+    <select id="sort">
+     <option value="rk">Classifica</option>
+     <option value="p">Prezzo più basso</option>
+     <option value="r">Più potente</option>
+     <option value="kg">Più leggero</option>
+     <option value="inch">Schermo più grande</option>
+    </select>
+   </label>
+  </div>
+  <div class="scroll">
+   <table class="stack" id="list">
+    <thead><tr><th>Posizione</th><th>Portatile</th><th>Prezzo</th><th>Processore e potenza</th><th>RAM</th><th>Disco</th><th>Schermo</th><th>Peso e batteria</th><th>Dove si compra</th><th>Pro e contro</th></tr></thead>
+    <tbody id="rows"></tbody>
+   </table>
+  </div>
+  <p style="margin-top:12px"><small id="count"></small></p>
+ </div>
+</section>
+
+<section class="band dark" id="tipi">
+ <div class="in">
+  <h2>Nuovo, ricondizionato o usato: cosa cambia</h2>
+  <p>Il prezzo non è tutto: cambia soprattutto la protezione se qualcosa si rompe.</p>
+  <div class="cmp" style="border-color:currentColor">
+   <div><h3>Nuovo</h3><p style="font-size:15px">Comprato in negozio o online da un venditore italiano.</p>
+    <dl><dt>Garanzia</dt><dd>2 anni, la dà il negozio</dd><dt>Reso</dt><dd>14 giorni se comprato online</dd><dt>Rischio</dt><dd>Minimo</dd><dt>Prezzo</dt><dd>Il più alto</dd></dl></div>
+   <div><h3>Ricondizionato</h3><p style="font-size:15px">Usato, controllato e rimesso a posto da un'azienda, poi spedito.</p>
+    <dl><dt>Garanzia</dt><dd>Almeno 12 mesi</dd><dt>Reso</dt><dd>14–30 giorni</dd><dt>Rischio</dt><dd>Basso: batteria non nuova, a volte tastiera straniera</dd><dt>Prezzo</dt><dd>Spesso la metà del nuovo</dd></dl></div>
+   <div><h3>Usato da un privato</h3><p style="font-size:15px">Annunci su Subito, eBay, Vinted.</p>
+    <dl><dt>Garanzia</dt><dd>Nessuna per legge, salvo scontrino ancora valido</dd><dt>Reso</dt><dd>No</dd><dt>Rischio</dt><dd>Più alto: va visto e provato di persona</dd><dt>Prezzo</dt><dd>Il più basso</dd></dl></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="usato">
+ <div class="in">
+  <h2>Se scegli l'usato: otto controlli prima di pagare</h2>
+  <ol class="chk">
+   <li><b>Vederlo e provarlo di persona</b>In un luogo pubblico, con calma, prima di dare soldi.</li>
+   <li><b>Controllare che sia quello dell'annuncio</b>Su Windows: Impostazioni › Sistema › Informazioni. Lì si leggono processore e RAM.</li>
+   <li><b>Account e blocchi tolti</b>Il venditore scollega il suo account Microsoft e ripristina Windows davanti a te.</li>
+   <li><b>Scontrino o fattura</b>Chiedilo sempre. Se c'è, il numero di serie sotto il portatile deve essere lo stesso.</li>
+   <li><b>Batteria</b>Chiedi in che stato è, poi stacca il caricatore e guarda se la carica scende in fretta.</li>
+   <li><b>Tastiera italiana</b>Prova i tasti à è ì ò ù: le tastiere inglesi non li hanno.</li>
+   <li><b>Prova tutto</b>Wi-Fi, webcam, casse, prese USB, ogni tasto, e che lo schermo non abbia macchie o righe.</li>
+   <li><b>Pagare solo dopo la prova</b>Se è spedito, usa il pagamento dentro il sito (eBay, Vinted), mai bonifici a sconosciuti. Su Vinted hai solo 2 giorni per segnalare un problema.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="band" id="negozi" style="padding-top:0">
+ <div class="in">
+  <h2>Dove vederli dal vivo a Perugia</h2>
+  <p>Gli indirizzi vengono da elenchi online: meglio telefonare prima per sapere se il modello è in negozio.</p>
+  <div class="shops">
+   <div><h3>MediaWorld Collestrada</h3><p>Via della Valtiera 181. Vende direttamente l'ASUS Zenbook 14 e il Lenovo Yoga Slim 7i Aura (1.099 €, simile al Yoga Slim 7 in classifica).</p></div>
+   <div><h3>Unieuro</h3><p>Via Settevalli 326/A e Via Trattati di Roma 75/B. Hanno il Lenovo IdeaPad Slim 5 16 (1° in classifica) e l'IdeaPad Slim 3 15 con ritiro in negozio: online risultano esauriti, chiedere se ce n'è uno.</p></div>
+   <div><h3>Euronics, Expert, Trony</h3><p>Euronics: Via Settevalli 333 e Via della Valtiera 5. Expert: Via Val di Rocco 38. Trony: centro Porta dell'Umbria. Online non abbiamo trovato i modelli della classifica, ma si può chiedere.</p></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band dark foot" id="metodo">
+ <div class="in">
+  <h2>Come è fatta la classifica</h2>
+  <p>Ogni portatile prende un punteggio che mette insieme cinque cose: <b>potenza del processore</b> (un quarto del voto), <b>prezzo</b> (un quarto), <b>memoria e disco</b> (un quinto), <b>sicurezza dell'acquisto</b>, cioè garanzia e affidabilità del venditore, e <b>comodità</b>, cioè schermo, peso e batteria. Per il prezzo contano anche il caricatore da comprare a parte e la spedizione.</p>
+  <p>La potenza viene dalla media dei test Cinebench R23 raccolti da Notebookcheck per ogni processore: un portatile sottile può andare un po' meno della media. Dove c'è scritto <i>stima</i> il dato è di un processore gemello.</p>
+  <p><b>Prezzi e annunci sono quelli visti il 20 dicembre 2026</b> e cambiano ogni giorno: gli annunci usati possono essere già venduti. Ricontrolla sempre prima di muoverti. Nessun venditore è stato contattato.</p>
+ </div>
+</footer>
+
+<script>
+{
+const D=[{"t":"nuovo","n":"Lenovo IdeaPad Slim 5 16","c":"83V7000XIX","p":899.9,"pn":"caricatore da comprare a parte (~40 €)","cpu":"Intel Core Ultra 9 185H","k":16,"r":17439,"rn":"","ram":"32 GB","rx":"aumentabile","ssd":"1 TB","inch":16,"sc":"IPS opaco","kg":1.85,"bat":"60 Wh","w":"Unieuro, ritiro nei negozi di Perugia","u":"https://www.unieuro.it/online/Notebook/LENOVO--Notebook-IdeaPad-Slim-5--Display-16-0-WUXGA-1920x1200--Processore-INTEL-Core-Ultra-9-185H--Memoria-RAM-32GB--Memoria-SSD-1TB--Scheda-grafica-Integrata--Sistema-Operativo-Windows-11-Home--LUNA-GREY--Caricatore-NON-incluso-pidLNV83V7000XIX","ok":"Il più potente, e l'unico nuovo con 32 GB sotto i 1.000 €.","ko":"Online risulta esaurito: telefonare agli Unieuro di Perugia. Caricatore non incluso. Schermo normale.","s":75.0,"rk":1},{"t":"usato","n":"ASUS Vivobook S14","c":"M3407HA, maggio 2026","p":850.0,"pn":"trattabile","cpu":"AMD Ryzen 9 270","k":8,"r":16529,"rn":"stima","ram":"32 GB","rx":"","ssd":"1 TB","inch":14,"sc":"IPS 2,5K","kg":1.4,"bat":"70 Wh","w":"Subito · Perugia","u":"https://www.subito.it/informatica/laptop-asus-vivobook-s14-m3407ha-perugia-672310287.htm","ok":"Quasi nuovo, 32 GB, 1 TB e un processore molto forte.","ko":"Tastiera inglese, un'ammaccatura e il bordo dello schermo rovinato: trattare sul prezzo.","s":69.2,"rk":2},{"t":"nuovo","n":"Lenovo ThinkBook 16 G8","c":"21SK00PFIX","p":965.74,"pn":"venduto da un negozio del marketplace","cpu":"Intel Core Ultra 9 185H","k":16,"r":17439,"rn":"","ram":"16 GB","rx":"aumentabile","ssd":"512 GB","inch":16,"sc":"IPS","kg":1.7,"bat":"45 Wh","w":"Online (confronto prezzi idealo)","u":"https://www.idealo.it/confronta-prezzi/212311827/lenovo-thinkbook-16-g8-ial-intel-core-ultra-9-16gb-512gb-windows-11-pro-21sk00pfix.html","ok":"Molto potente, Windows Pro, memoria aumentabile, caricatore incluso.","ko":"Batteria piccola: meglio alla scrivania.","s":68.3,"rk":3},{"t":"nuovo","n":"HP EliteBook 8 G1a 14","c":"AD4J5ET","p":1089.81,"pn":"+ 9,87 € di spedizione","cpu":"AMD Ryzen AI 7 350","k":8,"r":15870,"rn":"","ram":"16 GB","rx":"aumentabile","ssd":"512 GB","inch":14,"sc":"IPS opaco","kg":1.39,"bat":"62 Wh","w":"bpm-power.com (online)","u":"https://www.idealo.it/confronta-prezzi/208296307/hp-elitebook-8-g1a-14-ad4j5et-abz.html","ok":"Da ufficio: tastiera eccellente, processore veloce, robusto. Dura anni.","ko":"Schermo nella media. Solo online.","s":67.9,"rk":4},{"t":"nuovo","n":"ASUS ExpertBook PM3 16","c":"PM3606CHA-MB0171X","p":885.76,"pn":"+ 9,92 € di spedizione","cpu":"AMD Ryzen 7 8840HS","k":8,"r":13222,"rn":"","ram":"16 GB","rx":"aumentabile fino a 64 GB","ssd":"512 GB","inch":16,"sc":"IPS opaco","kg":1.83,"bat":"70 Wh","w":"bpm-power.com (online)","u":"https://www.idealo.it/confronta-prezzi/211762439/asus-expertbook-pm3-16-ryzen-7-8840hs-16gb-ram-512gb-ssd-90nx09t2-m005x0.html","ok":"Il miglior rapporto qualità/prezzo tra i nuovi: processore forte, batteria grande, Windows Pro, caricatore incluso.","ko":"Schermo normale, pesa 1,83 kg. Solo online.","s":67.7,"rk":5},{"t":"nuovo","n":"HP OmniBook 5 16, 1 TB","c":"16-ag1031nl","p":926.98,"pn":"con il codice HOLIDAY sul sito HP; caricatore a parte (~50 €)","cpu":"AMD Ryzen AI 7 350","k":8,"r":15870,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"1 TB","inch":16,"sc":"IPS opaco","kg":1.79,"bat":"59 Wh","w":"Sito HP (online)","u":"https://www.hp.com/it-it/shop/products/laptops/hp-omnibook-5-laptop-next-gen-ai-16-ag1031nl-d52ljea-abz","ok":"Il processore più veloce per ogni euro speso, 1 TB, tastierino numerico.","ko":"Colori dello schermo spenti. Prezzo con codice HOLIDAY. Caricatore a parte.","s":67.4,"rk":6},{"t":"nuovo","n":"HP OmniBook 7 Aero 13","c":"13-bg1003nl","p":1016.97,"pn":"con il codice HOLIDAY sul sito HP; caricatore a parte (~50 €)","cpu":"AMD Ryzen AI 7 350","k":8,"r":15870,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"1 TB","inch":13.3,"sc":"IPS luminoso","kg":0.99,"bat":"43 Wh","w":"Sito HP (online)","u":"https://www.hp.com/it-it/shop/products/laptops/hp-omnibook-7-aero-laptop-next-gen-ai-13-bg1003nl-d52kpea-abz","ok":"Meno di 1 kg, veloce, bello schermo.","ko":"Schermo da 13 pollici, piccolo per Excel. Batteria piccola, caricatore a parte.","s":67.4,"rk":7},{"t":"ricond","n":"Lenovo ThinkPad T14s Gen 3","c":"ricondizionato, grado A","p":696.0,"pn":"spedizione gratuita; versione 16 GB a 652 €","cpu":"Intel Core i7-1270P","k":12,"r":9718,"rn":"","ram":"32 GB","rx":"","ssd":"512 GB","inch":14,"sc":"IPS","kg":1.21,"bat":"57 Wh","w":"PC-Outlet.it (spedito da Reggio Emilia)","u":"https://www.pc-outlet.it/notebook-lenovo-thinkpad-t14s-gen-3-14-i7-32gb-ssd-512gb-win-11-pro/12714/","ok":"32 GB a meno di 700 €, leggero, 12 mesi di garanzia e 14 giorni per il reso.","ko":"Del 2022. Prima di ordinare chiedere se la tastiera è italiana e com'è la batteria.","s":67.2,"rk":8},{"t":"nuovo","n":"Lenovo IdeaPad Slim 3 15","c":"15IRH10","p":679.9,"pn":"","cpu":"Intel Core i5-13420H","k":8,"r":10679,"rn":"","ram":"16 GB","rx":"aumentabile in parte","ssd":"1 TB","inch":15.3,"sc":"IPS","kg":1.59,"bat":"50 Wh","w":"Unieuro, ritiro nei negozi di Perugia","u":"https://www.unieuro.it/online/Notebook/Notebook-IdeaPad-Slim-3--Display-15-WUXGA-1920x1200--Processore-Intel-CORE-i5-13420h--Memoria-RAM-16GB--Memoria-SSD-1TB--Scheda-grafica-Integrata--Sistema-Operativo-Windows-11-Home--LUNA-GREY--Alimentatore-incluso-pidLNV83K100V9IX","ok":"Il nuovo più economico che ha senso: 1 TB, va bene per Office e SPSS.","ko":"Tastiera non illuminata, schermo dai colori spenti, plastica. Online non disponibile: chiedere in negozio.","s":66.5,"rk":9},{"t":"usato","n":"HP EliteBook 845 G8","c":"2021, batteria nuova","p":439.0,"pn":"","cpu":"AMD Ryzen 7 PRO 5850U","k":8,"r":8676,"rn":"","ram":"16 GB","rx":"aumentabile","ssd":"1 TB","inch":14,"sc":"IPS","kg":1.37,"bat":"53 Wh","w":"Subito · Perugia (rivenditore)","u":"https://www.subito.it/informatica/hp-elitebook-845-g8-ryzen-7-pro-5850u-16gb-ram-1tb-perugia-671935211.htm","ok":"8 core, 1 TB e batteria nuova a meno di 450 €.","ko":"Del 2021. Su eBay lo stesso venditore indica la Toscana: chiedere dove si ritira e se fa fattura.","s":66.5,"rk":10},{"t":"nuovo","n":"HP OmniBook 7 14","c":"14-kk0000slx","p":849.99,"pn":"caricatore a parte (~50 €)","cpu":"AMD Ryzen 5 240","k":6,"r":13013,"rn":"dato da un solo test, probabilmente un po' meno","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":14,"sc":"IPS opaco","kg":1.54,"bat":"68 Wh","w":"Amazon.it","u":"https://www.amazon.it/HP-OmniBook-14-kk0000slx-Antiriflesso-Portatile/dp/B0GQZ8PM63","ok":"In metallo, batteria grande, buona webcam.","ko":"Processore di fascia media. Caricatore non incluso.","s":66.1,"rk":11},{"t":"nuovo","n":"Lenovo ThinkBook 16 G9","c":"21UT000FIX","p":1030.11,"pn":"","cpu":"AMD Ryzen 7 250","k":8,"r":14588,"rn":"","ram":"16 GB","rx":"aumentabile","ssd":"512 GB","inch":16,"sc":"IPS luminoso","kg":1.7,"bat":"48 Wh","w":"Online (confronto prezzi idealo)","u":"https://www.idealo.it/cat/3751/notebook.html?q=thinkbook%2016%20g9","ok":"Processore forte, schermo luminoso, Windows Pro, caricatore incluso.","ko":"Batteria nella media.","s":65.6,"rk":12},{"t":"nuovo","n":"Lenovo ThinkPad E14 Gen 7","c":"21T0007WIX","p":1086.3,"pn":"","cpu":"AMD Ryzen 7 250","k":8,"r":14588,"rn":"","ram":"16 GB","rx":"aumentabile","ssd":"512 GB","inch":14,"sc":"IPS","kg":1.41,"bat":"48 Wh","w":"Online (confronto prezzi idealo)","u":"https://www.idealo.it/cat/3751/notebook.html?q=thinkpad%20e14%20gen%207","ok":"Tastiera e qualità ThinkPad con un processore più forte del Gen 8.","ko":"Schermo semplice, batteria media.","s":64.2,"rk":13},{"t":"nuovo","n":"HP OmniBook 5 16 OLED, 1 TB","c":"16-bp0001nl","p":944.98,"pn":"con il codice HOLIDAY sul sito HP; caricatore a parte (~50 €)","cpu":"AMD Ryzen AI 7 445","k":6,"r":10590,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"1 TB","inch":16,"sc":"OLED","kg":1.69,"bat":"68 Wh","w":"Sito HP (online)","u":"https://www.hp.com/it-it/shop/products/laptops/hp-omnibook-5-laptop-next-gen-ai-16-bp0001nl-d5ec1ea-abz","ok":"Bello schermo OLED e disco da 1 TB.","ko":"Processore a soli 6 core, più lento degli altri HP. Caricatore a parte.","s":63.1,"rk":14},{"t":"usato","n":"Acer Aspire 14 AI OLED","c":"2024, con scontrino","p":650.0,"pn":"","cpu":"Intel Core Ultra 5 226V","k":8,"r":9660,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":14,"sc":"OLED","kg":1.4,"bat":"65 Wh","w":"Subito · Perugia","u":"https://www.subito.it/informatica/acer-aspire-14-ai-oled-perugia-668119165.htm","ok":"Recente, schermo OLED, batteria lunga, scontrino Unieuro con circa 1 anno di garanzia.","ko":"Memoria fissa.","s":63.0,"rk":15},{"t":"nuovo","n":"HP OmniBook 5 16 OLED","c":"16-bm0003nlx","p":899.98,"pn":"con il codice sconto HOLIDAY sul sito HP; caricatore a parte (~50 €)","cpu":"Intel Core Ultra 7 355","k":8,"r":11033,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":16,"sc":"OLED","kg":1.68,"bat":"68 Wh","w":"Sito HP (online)","u":"https://www.hp.com/it-it/shop/products/laptops/hp-omnibook-5-laptop-next-gen-ai-16-bm0003nlx-du5z0ea-abz","ok":"Schermo OLED molto bello, buona batteria, processore dell'ultima generazione.","ko":"Il prezzo vale solo con il codice HOLIDAY. Memoria fissa. Caricatore a parte.","s":62.8,"rk":16},{"t":"nuovo","n":"ASUS Zenbook 14 OLED","c":"UX3480AA","p":1080.73,"pn":"","cpu":"Intel Core Ultra 7 355","k":8,"r":11033,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":14,"sc":"OLED","kg":1.25,"bat":"70 Wh","w":"Online (confronto prezzi idealo)","u":"https://www.idealo.it/cat/3751/notebook.html?q=zenbook%2014%20ux3480aa","ok":"Leggero, silenzioso, schermo OLED bellissimo, batteria lunga.","ko":"Memoria fissa. Caro per la potenza che offre.","s":62.5,"rk":17},{"t":"usato","n":"Dell Latitude 7430 (i5)","c":"2022","p":379.0,"pn":"","cpu":"Intel Core i5 di 12ª gen.","k":10,"r":6365,"rn":"modello esatto non indicato","ram":"16 GB","rx":"aumentabile","ssd":"512 GB","inch":14,"sc":"IPS","kg":1.22,"bat":"58 Wh","w":"Subito · Perugia (rivenditore)","u":"https://www.subito.it/informatica/dell-latitude-7430-i5-12th-gen-16gb-ram-512gb-ssd-perugia-672288649.htm","ok":"Leggero, 512 GB, prezzo basso.","ko":"Batteria all'88%, tastiera sostituita.","s":62.5,"rk":18},{"t":"nuovo","n":"Acer Swift Go 16 OLED","c":"SFG16-I71-59GP","p":938.99,"pn":"venduto da un negozio terzo sul sito MediaWorld; caricatore a parte (~40 €)","cpu":"Intel Core Ultra 5 325","k":8,"r":10714,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":16,"sc":"OLED","kg":1.36,"bat":"71 Wh","w":"Online (marketplace MediaWorld o bpm-power)","u":"https://www.idealo.it/confronta-prezzi/213843586/acer-swift-go-16-ai-sfg16-i71-59gp-16-oled-intel-core-ultra-5-325-16gb-ram-512gb-ssd-nx-jwnet-002.html","ok":"Leggerissimo per un 16 pollici, schermo OLED, batteria grande.","ko":"Memoria fissa, caricatore non incluso.","s":62.3,"rk":19},{"t":"usato","n":"Dell Latitude 7430 (i7)","c":"2022, batteria nuova","p":399.0,"pn":"","cpu":"Intel Core i7 di 12ª gen.","k":10,"r":7486,"rn":"modello esatto non indicato","ram":"16 GB","rx":"aumentabile","ssd":"256 GB","inch":14,"sc":"IPS luminoso","kg":1.22,"bat":"58 Wh","w":"Subito · Perugia (rivenditore)","u":"https://www.subito.it/informatica/dell-latitude-7430-i7-12th-gen-16gb-ram-256gb-ssd-perugia-672102490.htm","ok":"Leggero, schermo luminoso, batteria nuova.","ko":"Disco da soli 256 GB. Stesso rivenditore dell'EliteBook: chiedere fattura.","s":61.6,"rk":20},{"t":"nuovo","n":"Lenovo ThinkPad E14 Gen 8","c":"21Y6007WIX","p":1059.0,"pn":"","cpu":"Intel Core Ultra 5 325","k":8,"r":10714,"rn":"","ram":"16 GB","rx":"aumentabile","ssd":"512 GB","inch":14,"sc":"IPS luminoso","kg":1.34,"bat":"48 Wh","w":"Online (confronto prezzi idealo)","u":"https://www.idealo.it/cat/3751/notebook.html?q=thinkpad%20e14%20gen%208","ok":"Ottima tastiera ThinkPad, leggero, Windows Pro, caricatore incluso.","ko":"Batteria piccola, processore di base per questo prezzo.","s":60.8,"rk":21},{"t":"nuovo","n":"Dell 16 (32 GB)","c":"H5G3P","p":1299.0,"pn":"","cpu":"AMD Ryzen AI 7 350","k":8,"r":15870,"rn":"","ram":"32 GB","rx":"","ssd":"1 TB","inch":16,"sc":"IPS","kg":1.98,"bat":"non indicata","w":"Online, una sola offerta su idealo","u":"https://www.idealo.it/cat/3751/notebook.html?q=dell%2016%20ryzen%20ai%207%20350%2032gb","ok":"32 GB e 1 TB con un processore veloce.","ko":"Al limite del budget, pesante, in plastica. Venditore non identificato.","s":60.8,"rk":22},{"t":"nuovo","n":"Lenovo Yoga Slim 7 14","c":"14ILL11","p":1078.82,"pn":"+ 9,96 € di spedizione; caricatore a parte (~40 €)","cpu":"Intel Core Ultra 7 266V","k":8,"r":10019,"rn":"stima","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":14,"sc":"OLED","kg":1.16,"bat":"70 Wh","w":"bpm-power.com (online)","u":"https://www.idealo.it/cat/3751/notebook.html?q=yoga%20slim%207%2014ill11","ok":"Il più bello: leggerissimo, schermo OLED splendido, batteria per tutto il giorno.","ko":"Memoria fissa, potenza media per calcoli pesanti. Caricatore a parte.","s":60.6,"rk":23},{"t":"usato","n":"ASUS Zenbook S 13 OLED","c":"UM5302TA, 2022","p":770.32,"pn":"accetta offerte","cpu":"AMD Ryzen 7 6800U","k":8,"r":10653,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"1 TB","inch":13.3,"sc":"OLED","kg":1.1,"bat":"67 Wh","w":"eBay · Città di Castello (~50 km)","u":"https://www.ebay.it/itm/397817005031","ok":"Leggerissimo, schermo OLED, 1 TB.","ko":"Del 2022 e caro per l'età. Annuncio fermo da aprile. Schermo da 13 pollici.","s":60.6,"rk":24},{"t":"ricond","n":"HP EliteBook 840 G10","c":"ricondizionato, grado Buono","p":834.69,"pn":"con 32 GB circa 978 €","cpu":"Intel Core i5-1340P","k":12,"r":10921,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":14,"sc":"IPS","kg":1.36,"bat":"51 Wh","w":"refurbed.it (spedito dalla Slovacchia)","u":"https://www.refurbed.it/p/hp-elitebook-840-g10-i5-1340p/","ok":"Del 2023, tastiera italiana, 12 mesi di garanzia, 30 giorni per il reso.","ko":"Con 32 GB sale a circa 978 €.","s":60.2,"rk":25},{"t":"usato","n":"HP 255 G9","c":"2022","p":299.99,"pn":"315,69 € con la commissione Vinted","cpu":"AMD Ryzen 5 5625U","k":6,"r":8263,"rn":"","ram":"16 GB","rx":"aumentabile","ssd":"512 GB","inch":15.6,"sc":"base","kg":1.74,"bat":"41 Wh","w":"Vinted · Perugia","u":"https://www.vinted.it/items/10298721913-notebook-hp-255-g9-156-amd-ryzen-5-5625u-16gb-ram-512gb-ssd-windows-11","ok":"Il più economico che rispetta i requisiti.","ko":"Segni d'uso, schermo forse di bassa qualità. Su Vinted solo 2 giorni per contestare.","s":60.1,"rk":26},{"t":"usato","n":"Lenovo ThinkPad T14 Gen 2","c":"2021, batteria 92%","p":389.0,"pn":"un secondo esemplare a 399 € (batteria 89%)","cpu":"Intel Core i7-1185G7","k":4,"r":5324,"rn":"","ram":"16 GB","rx":"aumentabile","ssd":"512 GB","inch":14,"sc":"IPS","kg":1.47,"bat":"50 Wh","w":"Subito · Perugia (rivenditore)","u":"https://www.subito.it/informatica/lenovo-thinkpad-t14-gen-2-i7-11th-16gb-ram-512gb-s-perugia-669738875.htm","ok":"Tastiera ThinkPad, batteria in buono stato.","ko":"Del 2021, processore a 4 core: lento rispetto agli altri.","s":60.1,"rk":27},{"t":"usato","n":"Samsung Galaxy Book4","c":"gennaio 2026, come nuovo","p":599.0,"pn":"","cpu":"Intel Core 7 150U","k":10,"r":8722,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":15.6,"sc":"IPS","kg":1.55,"bat":"54 Wh","w":"Subito · Fratta Todina (~35 km)","u":"https://www.subito.it/informatica/samsung-galaxy-book4-core-7-16gb-ram-512gb-ssd-perugia-671778723.htm","ok":"Praticamente nuovo (1 solo ciclo di batteria), con documenti d'acquisto.","ko":"Processore di fascia media.","s":59.2,"rk":28},{"t":"usato","n":"MSI Prestige 16 AI Studio","c":"2024, con scheda video","p":1100.0,"pn":"","cpu":"Intel Core Ultra 7 155H","k":16,"r":14965,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"1 TB","inch":16,"sc":"IPS 2,5K","kg":1.6,"bat":"99,9 Wh","w":"Subito · Perugia","u":"https://www.subito.it/informatica/msi-prestige-16-ai-core-7-ultra-rtx-4050-perugia-667817650.htm","ok":"Potente, grande schermo bellissimo, batteria enorme, tastiera italiana.","ko":"Ha una scheda video da giochi che non serve e si paga. Caro per un usato.","s":58.5,"rk":29},{"t":"nuovo","n":"ASUS Zenbook 14","c":"UM3406GA-QD068W","p":1199.0,"pn":"","cpu":"AMD Ryzen AI 7 445","k":6,"r":10590,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":14,"sc":"Full HD+","kg":1.2,"bat":"circa 75 Wh","w":"MediaWorld (anche nel negozio di Collestrada)","u":"https://www.mediaworld.it/it/product/_asus-zenbook-14-um3406-14-processore-amd-ryzen-ai-7amd-ryzentm-ai-7-445-processor-20ghz-14mb-cache-up-to-46ghz-6-cores-12-threads-amd-radeontm-onboard-graphics-ram-16-gb-black-windows-11-home-558305.html","ok":"Leggero e curato; si può vedere dal vivo a MediaWorld Collestrada.","ko":"Caro: online la versione con schermo OLED migliore costa circa 1.080 €.","s":57.4,"rk":30},{"t":"usato","n":"MSI Modern 15","c":"B7M, 2023","p":515.4,"pn":"accetta offerte","cpu":"AMD Ryzen 7 7730U","k":8,"r":10076,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":15.6,"sc":"IPS","kg":1.75,"bat":"39 Wh","w":"eBay · Deruta (~20 km)","u":"https://www.ebay.it/itm/357582507923","ok":"Processore a 8 core a buon prezzo.","ko":"Annuncio fermo da settembre 2025: forse già venduto. Batteria piccola.","s":57.3,"rk":31},{"t":"usato","n":"Acer Aspire 5","c":"A515-56, 2020-21","p":465.44,"pn":"accetta offerte","cpu":"Intel Core i7-1165G7","k":4,"r":5110,"rn":"","ram":"16 GB","rx":"aumentabile","ssd":"1 TB","inch":15.6,"sc":"IPS","kg":1.65,"bat":"48 Wh","w":"eBay · Perugia","u":"https://www.ebay.it/itm/316489206740","ok":"1 TB, ritiro a Perugia.","ko":"Del 2020-21, processore a 4 core: caro per l'età.","s":56.3,"rk":32},{"t":"ricond","n":"Dell Latitude 7320","c":"ricondizionato, grado Buono","p":442.99,"pn":"","cpu":"Intel Core i5-1135G7","k":4,"r":4724,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":13.3,"sc":"IPS","kg":1.2,"bat":"42 Wh","w":"refurbed.it (spedito dall'Irlanda)","u":"https://www.refurbed.it/p/dell-latitude-7320-i5-1135g7/","ok":"Economico e leggero, con 12 mesi di garanzia.","ko":"Solo tastiera inglese o tedesca, processore vecchio a 4 core, schermo da 13 pollici.","s":55.9,"rk":33},{"t":"usato","n":"Lenovo IdeaPad Slim 3 15","c":"15AMN8, 2023","p":350.0,"pn":"trattabile","cpu":"AMD Ryzen 5 7520U","k":4,"r":5149,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":15.6,"sc":"da verificare","kg":1.62,"bat":"47 Wh","w":"Subito · Fossato di Vico (~45 km)","u":"https://www.subito.it/informatica/notebook-lenovo-perugia-670623758.htm","ok":"Economico, con garanzia fino a febbraio 2027.","ko":"Processore debole a 4 core; lo schermo potrebbe essere di qualità bassa.","s":55.8,"rk":34},{"t":"usato","n":"HP 15s","c":"fq5023nl, 2022","p":545.99,"pn":"+ 5 € di spedizione","cpu":"Intel Core i7-1255U","k":10,"r":7970,"rn":"","ram":"16 GB","rx":"aumentabile","ssd":"512 GB","inch":15.6,"sc":"base","kg":1.69,"bat":"41 Wh","w":"eBay · Assisi (~25 km)","u":"https://www.ebay.it/itm/188012017412","ok":"Processore i7 di 12ª generazione.","ko":"Venditore senza recensioni, schermo di qualità incerta, prezzo alto.","s":53.8,"rk":35},{"t":"usato","n":"Samsung Galaxy Book2","c":"2022","p":480.0,"pn":"504,70 € con la commissione Vinted","cpu":"Intel Core i5-1235U","k":10,"r":6365,"rn":"","ram":"16 GB","rx":"non aumentabile","ssd":"512 GB","inch":15.6,"sc":"IPS","kg":1.57,"bat":"54 Wh","w":"Vinted · Terni (~85 km)","u":"https://www.vinted.it/items/8674753187-samsung-galaxy-book2-156-i5-12a-gen-16gb-ram-512gb-ssd-ottime-condizioni","ok":"In ottime condizioni, 512 GB.","ko":"Annuncio di 8 mesi fa, lontano. Processore di base.","s":53.0,"rk":36}];
+const TOT=D.length;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>(Number.isInteger(n)?n.toLocaleString('it-IT'):n.toLocaleString('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2}))+' €';
+const dec=n=>n.toLocaleString('it-IT',{maximumFractionDigits:2});
+const MAXR=Math.max(...D.map(d=>d.r));
+const lvl=r=>r>=14000?'molto alta':r>=10000?'alta':r>=7500?'media':'bassa';
+const TL={nuovo:'Nuovo',ricond:'Ricondizionato',usato:'Usato in Umbria'};
+const find=n=>D.find(d=>d.n===n);
+const picks=[
+ ['Il migliore in assoluto','Lenovo IdeaPad Slim 5 16','Il più potente, con 32 GB e 1 TB. Online è esaurito: chiedere agli Unieuro di Perugia.'],
+ ['Nuovo e disponibile subito','ASUS ExpertBook PM3 16','Processore forte, batteria grande, caricatore incluso. Si ordina online.'],
+ ['Con garanzia, sotto 700 €','Lenovo ThinkPad T14s Gen 3','Ricondizionato con 32 GB e 12 mesi di garanzia. Chiedere se la tastiera è italiana.'],
+ ['Usato, a Perugia','ASUS Vivobook S14','Quasi nuovo, 32 GB. Tastiera inglese e un\'ammaccatura: c\'è margine per trattare.'],
+ ['Per spendere poco','HP EliteBook 845 G8','8 core, 1 TB e batteria nuova a 439 €. Del 2021: chiedere la fattura.']
+];
+document.getElementById('picks').innerHTML=picks.map(([why,n,t])=>{const d=find(n);return d?`<div class="pk"><span class="why">${esc(why)}</span><span class="nm">${esc(d.n)}</span><span class="pr">${eur(d.p)}</span><span class="rk">${d.rk}° in classifica · ${esc(TL[d.t])}</span><p>${esc(t)}</p><a href="${esc(d.u)}" target="_blank" rel="noopener">Vedi l'offerta</a></div>`:''}).join('');
+const row=d=>`<tr class="${d.rk<=5?'top':''}">
+<td class="rk"><b>${d.rk}°</b><small>su ${TOT}</small></td>
+<td class="nm"><strong>${esc(d.n)}</strong><small>${esc(d.c)}</small><span class="tag ${d.t}">${esc(TL[d.t])}</span></td>
+<td class="pr"><b>${eur(d.p)}</b>${d.pn?`<small>${esc(d.pn)}</small>`:''}</td>
+<td>${esc(d.cpu)}<small>${d.k} core</small><div class="bar${d.r>=14000?' hi':''}" role="img" aria-label="Potenza ${lvl(d.r)}"><i style="width:${Math.round(d.r/MAXR*100)}%"></i></div><small>Potenza: ${lvl(d.r)}${d.rn?' ('+esc(d.rn)+')':''}</small></td>
+<td>${esc(d.ram)}${d.rx?`<small>${esc(d.rx)}</small>`:''}</td>
+<td>${esc(d.ssd)}</td>
+<td class="sc"><b>${dec(d.inch)}″</b><small>${esc(d.sc)}</small></td>
+<td>${dec(d.kg)} kg<small>batteria ${esc(d.bat)}</small></td>
+<td class="w">${esc(d.w)}<br><a href="${esc(d.u)}" target="_blank" rel="noopener">Vedi l'offerta</a></td>
+<td class="pc"><span class="ok">Sì: ${esc(d.ok)}</span><span class="ko">Attenzione: ${esc(d.ko)}</span></td>
+</tr>`;
+let f='all',s='rk';
+try{const v=JSON.parse(localStorage.getItem('portatili-vista')||'{}');if(v.f)f=v.f;if(v.s)s=v.s}catch(e){}
+const sel=document.getElementById('sort');
+const cur=()=>{const l=D.filter(d=>f==='all'||d.t===f).slice();const k=s;l.sort((a,b)=>k==='r'||k==='inch'?b[k]-a[k]||a.rk-b.rk:a[k]-b[k]||a.rk-b.rk);return l};
+const draw=()=>{
+ const l=cur();
+ document.getElementById('rows').innerHTML=l.map(row).join('');
+ document.getElementById('count').textContent=`${l.length} portatili mostrati su ${TOT}. Prezzi visti il 20 dicembre 2026.`;
+ for(const b of document.querySelectorAll('#filters button'))b.setAttribute('aria-pressed',String(b.dataset.f===f));
+ sel.value=s;
+ try{localStorage.setItem('portatili-vista',JSON.stringify({f,s}))}catch(e){}
+};
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.f;draw()}});
+sel.addEventListener('change',()=>{s=sel.value;draw()});
+addEventListener('claude:export',e=>e.detail.setRows('#list',D.map(d=>({'Posizione':d.rk+'°','Portatile':d.n+' ('+d.c+')','Tipo':TL[d.t],'Prezzo':eur(d.p)+(d.pn?' – '+d.pn:''),'Processore':d.cpu+', '+d.k+' core, potenza '+lvl(d.r),'RAM':d.ram+(d.rx?' ('+d.rx+')':''),'Disco':d.ssd,'Schermo':dec(d.inch)+'″ '+d.sc,'Peso':dec(d.kg)+' kg','Batteria':d.bat,'Dove':d.w,'Link':d.u,'Pro':d.ok,'Attenzione':d.ko}))));
+draw();
+}
+</script>
+</body>
+</html>
